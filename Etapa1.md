@@ -19,7 +19,7 @@ Seccion 5 a 9 del notebook
 ### a) Descripción de resultados y análisis de métricas 
 
 **Resumen general del rendimiento**
-- Se probaron varios modelos de clasificación (KNN, Naive Bayes, Random Forest).  
+- Se probaron varios modelos de clasificación (KNN, Naive Bayes, Random Forest, y un cuarto de Logistic Regression usando word embeddings).  
 - **Mejor modelo final:** **Random Forest**, que superó al resto en precisión global y balance entre clases.  
 - **Métricas globales (evaluación final):**
   - **Accuracy (exactitud):** **0.9602** (96.02%).
@@ -90,3 +90,7 @@ que contiene la etiqueta asignada por el modelo que seleccionaron.
 ### d) Generar un video de máximo 5 minutos explicando su proyecto y resultados
 
 ## Trabajo en equipo
+
+### Roles y las tareas realizadas por cada integrante del grupo
+
+### Distribucion de los 100 puntos

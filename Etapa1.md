@@ -16,7 +16,7 @@ Seccion 5 a 9 del notebook
 
 ## Resultados
 
-### a) Descripción de resultados y análisis de métricas (Random Forest)
+### a) Descripción de resultados y análisis de métricas 
 
 **Resumen general del rendimiento**
 - Se probaron varios modelos de clasificación (KNN, Naive Bayes, Random Forest).  

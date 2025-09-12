@@ -2,22 +2,22 @@
 
 ---
 
-## 📌 Documentación del proceso de aprendizaje automático
+## Documentación del proceso de aprendizaje automático
 > **Ponerl el CANVAS**
 
 ---
 
-## 🗂️ Entendimiento y preparación de los datos
+## Entendimiento y preparación de los datos
 - **Referencia:** Sección 1 a 5 del notebook
 
 ---
 
-## 🤖 Modelado y evaluación
+## Modelado y evaluación
 - **Referencia:** Sección 5 a 9 del notebook
 
 ---
 
-## 📊 Resultados
+## Resultados
 
 ### a) Descripción de resultados y análisis de métricas  
 
@@ -97,7 +97,7 @@ que contiene la etiqueta asignada por el modelo que seleccionaron.
 
 ---
 
-## 🤝 Trabajo en equipo
+## Trabajo en equipo
 
 ### Roles y las tareas realizadas por cada integrante del grupo
 

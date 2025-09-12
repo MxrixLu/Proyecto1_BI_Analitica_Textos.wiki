@@ -100,5 +100,34 @@ que contiene la etiqueta asignada por el modelo que seleccionaron.
 ## Trabajo en equipo
 
 ### Roles y las tareas realizadas por cada integrante del grupo
+Roles definidos para los integrantes: 
+
+* **Maria Lucia Benavides Domínguez** : Líder de proyecto y líder de analítica
+* **Daniel Camilo Quimbay Velasquez** : Líder de negocio y líder de analítica
+* **Yohan Felipe Gaitan** : Líder de datos y líder de analítica
+
+Trabajo realizado por cada uno: 
+* **Maria Lucia Benavides Domínguez**  
+  - **Tareas principales:** Tokenización y vectorización de datos, implementación del algoritmo **Naive Bayes**, cálculo de métricas de desempeño, desarrollo del **modelo Canvas** y apoyo constante en conversaciones y coordinación del equipo.  
+  - **Dedicación:** 4 horas.  
+  - **Retos superados:** Probó tres variantes del algoritmo para comparar su rendimiento antes de decidir el enfoque final, realizando análisis detallado de métricas para elegir la mejor opción.  
+  - **Herramientas utilizadas:** ChatGPT para explorar ideas de algoritmos, resolver dudas técnicas y generar gráficas de métricas.
+
+* **Daniel Camilo Quimbay Velasquez**  
+  - **Tareas principales:** Análisis de resultados y métricas de calidad, implementación del algoritmo **Random Forest**, desarrollo del **modelo Canvas** y participación activa en la comunicación y apoyo al equipo.  
+  - **Dedicación:** 4 horas.  
+  - **Retos superados:** Investigó de forma autónoma un algoritmo no explicado en clase, profundizando en su funcionamiento para asegurar su correcta aplicación.  
+  - **Herramientas utilizadas:** ChatGPT para obtener ideas de algoritmos, aclarar conceptos técnicos y crear gráficas de métricas.
+
+* **Yohan Felipe Gaitan**  
+  - **Tareas principales:** Preparación y entendimiento de datos, tokenización, implementación de los algoritmos **KNN** y **Regresión Logística**, y elaboración de métricas de evaluación. Participó activamente en el soporte y diálogo con el equipo.  
+  - **Dedicación:** 4 horas.  
+  - **Retos superados:** Se enfrentó al desafío de trabajar con embeddings, investigando y comprendiendo su funcionamiento para aplicarlos correctamente en el modelo.  
+  - **Herramientas utilizadas:** ChatGPT para generar ideas de algoritmos, aclarar dudas sobre técnicas avanzadas y producir gráficas de métricas.
+
 
 ### Distribución de los 100 puntos
+
+La división de puntos es equitativa entre todos los integrantes con un 33.3333 puntos para cada uno. 
+Consideramos que fuimos ordenados y eficientes al realizar el proyecto, intentaremos realizar las revisiones con un poco más de tiempo y compartir con todo el equipo nuestros avances de manera constante. 
+

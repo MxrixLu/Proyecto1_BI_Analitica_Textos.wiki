@@ -1,22 +1,25 @@
 # Etapa 1. Construcción de modelos de analítica de textos
 
+---
 
-## Documentación del proceso de aprendizaje automático. 
+## 📌 Documentación del proceso de aprendizaje automático
+> **Ponerl el CANVAS**
 
-Ponerl el CANVAS 
+---
 
+## 🗂️ Entendimiento y preparación de los datos
+- **Referencia:** Sección 1 a 5 del notebook
 
-## Entendimiento y preparación de los datos
+---
 
-Seccion 1 a 5 del notebook
+## 🤖 Modelado y evaluación
+- **Referencia:** Sección 5 a 9 del notebook
 
-## Modelado y evaluación
+---
 
-Seccion 5 a 9 del notebook
+## 📊 Resultados
 
-## Resultados
-
-### a) Descripción de resultados y análisis de métricas 
+### a) Descripción de resultados y análisis de métricas  
 
 **Resumen general del rendimiento**
 - Se probaron varios modelos de clasificación (KNN, Naive Bayes, Random Forest, y un cuarto de Logistic Regression usando word embeddings).  
@@ -80,17 +83,22 @@ Seccion 5 a 9 del notebook
 - **Focalización precisa:** permite priorizar acciones donde realmente se necesitan.  
 - **Rendición de cuentas:** demuestra a donantes y socios que las decisiones se basan en la voz ciudadana.  
 - **Adaptabilidad:** reentrenamiento continuo garantiza que el sistema siga siendo relevante ante nuevos problemas sociales.
+
 ---
-### c) Entregar los datos de prueba compartidos, en formato excel, con una columna adicional
+
+### c) Entregar los datos de prueba compartidos, en formato excel, con una columna adicional  
 que contiene la etiqueta asignada por el modelo que seleccionaron.
 
 [Datos_prueba_con_predicciones.xlsx](https://github.com/user-attachments/files/22258662/Datos_prueba_con_predicciones.xlsx)
 
 ---
+
 ### d) Generar un video de máximo 5 minutos explicando su proyecto y resultados
 
-## Trabajo en equipo
+---
+
+## 🤝 Trabajo en equipo
 
 ### Roles y las tareas realizadas por cada integrante del grupo
 
-### Distribucion de los 100 puntos
+### Distribución de los 100 puntos

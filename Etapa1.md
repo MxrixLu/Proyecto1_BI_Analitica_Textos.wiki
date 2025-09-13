@@ -3,7 +3,8 @@
 ---
 
 ## Documentación del proceso de aprendizaje automático
-> **Ponerl el CANVAS**
+
+[Modelo Canvas.pdf](https://github.com/MxrixLu/Proyecto1_BI_Analitica_Textos/blob/main/CanvasML%20v1.2.1.pdf)
 
 ---
 

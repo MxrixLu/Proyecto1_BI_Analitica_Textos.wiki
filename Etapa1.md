@@ -96,7 +96,7 @@ que contiene la etiqueta asignada por el modelo que seleccionaron.
 
 ### d) Generar un video de máximo 5 minutos explicando su proyecto y resultados
 
----
+[Video explicación del proyecto](https://youtu.be/O58mavNQLIA)
 
 ## Trabajo en equipo
 

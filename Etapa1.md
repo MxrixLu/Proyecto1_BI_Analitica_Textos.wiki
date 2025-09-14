@@ -8,10 +8,13 @@
 
 ---
 
-## Entendimiento y preparación de los datos
-- **Referencia:** Sección 1 a 5 del notebook
-
+- **Importante**: El notebook se encuentra como archivo en este repositorio con el nombre *Proyecto1BI.ipynb*
 ---
+## Entendimiento y preparación de los datos
+
+- **Referencia:** Sección 1 a 5 del notebook 
+
+
 
 ## Modelado y evaluación
 - **Referencia:** Sección 5 a 9 del notebook
